@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tools – Thomas Gerdes</title>
+<meta name="author" content="Thomas Gerdes">
+<meta name="description" content="Small web tools for libraries and open science by Thomas Gerdes.">
+<style>
+  :root {
+    --bg: #f6f7f7; --surface: #ffffff; --text: #1d2324; --muted: #5d6667;
+    --line: #d9dede; --accent: #006c66;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #151a1a; --surface: #1e2525; --text: #e7ecec; --muted: #a4adad; --line: #364040; --accent: #3fb3a8; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: Roboto, system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+    font-size: 16px; line-height: 1.5;
+  }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 16px; }
+  a { color: var(--accent); }
+  header { padding: 40px 0 8px; }
+  h1 { margin: 0; font-size: 1.75rem; color: var(--accent); }
+  .lead { margin: 4px 0 0; color: var(--muted); }
+  .tools { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; margin: 24px 0; }
+  .tool {
+    display: block; background: var(--surface); border: 1px solid var(--line);
+    border-radius: 10px; padding: 20px; color: var(--text); text-decoration: none;
+  }
+  .tool:hover, .tool:focus-visible { border-color: var(--accent); outline: none; }
+  .tool h2 { margin: 0 0 6px; font-size: 1.1rem; color: var(--accent); }
+  .tool p { margin: 0; color: var(--muted); font-size: .95rem; }
+  footer { color: var(--muted); font-size: .9rem; padding: 8px 0 32px; }
+</style>
+</head>
+<body>
+<header class="wrap">
+  <h1>Tools</h1>
+  <p class="lead">Small web tools for libraries and open science by <a href="https://thomasgerdes.de">Thomas Gerdes</a>.</p>
+</header>
+
+<main class="wrap">
+  <div class="tools">
+    <a class="tool" href="/library-new-acquisitions/">
+      <h2>Library New Acquisitions</h2>
+      <p>Turns the monthly acquisitions export into an email newsletter with APA-formatted entries.</p>
+    </a>
+  </div>
+</main>
+
+<footer class="wrap">
+  © 2026 <a href="https://thomasgerdes.de">Thomas Gerdes</a> ·
+  <a href="https://github.com/thomasgerdes">GitHub</a>
+</footer>
+</body>
+</html>
