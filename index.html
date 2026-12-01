@@ -16,8 +16,6 @@
 <meta name="twitter:card" content="summary_large_image">
 <style>
   :root {
-    --header: #000000;
-    --header-text: #ffffff;
     --bg: #fafaf8;
     --text: #1a1917;
     --muted: #8a8680;
@@ -33,12 +31,8 @@
   a { color: var(--link); }
   .wrap { max-width: 720px; margin: 0 auto; padding: 0 16px; }
 
-  .site-header { background: var(--header); color: var(--header-text); }
-  .site-header .wrap { max-width: 1440px; padding: 36px clamp(16px, 8vw, 120px); display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; }
-  .site-header a { color: var(--header-text); text-decoration: none; }
-  .site-title { font-size: 1.25rem; text-transform: uppercase; }
-  .site-header nav a { font-size: 1.1rem; }
-  .site-header a:hover, .site-header a:focus-visible { text-decoration: underline; }
+  .back { font-size: .95rem; margin: 0 0 40px; }
+  .back a { color: var(--muted); }
 
   main.wrap { padding-top: 64px; padding-bottom: 48px; }
   h1 { font-size: clamp(2.4rem, 6vw, 3.6rem); font-weight: 400; line-height: 1.2; margin: 0 0 16px; }
@@ -58,14 +52,8 @@
 </style>
 </head>
 <body>
-<header class="site-header">
-  <div class="wrap">
-    <a class="site-title" href="https://thomasgerdes.de">Dr. Thomas Gerdes</a>
-    <nav aria-label="Main"><a href="https://thomasgerdes.de">Back to the website</a></nav>
-  </div>
-</header>
-
 <main class="wrap">
+  <p class="back"><a href="https://thomasgerdes.de">← Back to the website</a></p>
   <h1>Tools</h1>
   <p class="lead">Small web tools for libraries. All of them are open source and run entirely in your browser – no data is uploaded.</p>
 
