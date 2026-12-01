@@ -36,9 +36,9 @@
   .site-header { padding: 24px clamp(1.5rem, 5vw, 2rem) 0; text-align: right; font-size: clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.227), 1rem); }
   .site-header a { color: var(--muted); }
 
-  main.wrap { padding-top: 64px; padding-bottom: 48px; }
-  h1 { font-size: clamp(1.976rem, 1.976rem + ((1vw - 0.2rem) * 2.771), 3.5rem); font-weight: 400; line-height: 1.2; margin: 0 0 16px; }
-  .lead { margin: 0 0 48px; }
+  main.wrap { padding-top: 48px; }
+  h1 { font-size: clamp(1.976rem, 1.976rem + ((1vw - 0.2rem) * 2.771), 3.5rem); font-weight: 400; line-height: 1.2; margin: 0 0 12px; }
+  .lead { margin: 0 0 32px; }
 
   .tool { border-top: 1px solid var(--line); padding: 28px 0; display: flex; gap: 28px; align-items: flex-start; }
   .tool-image { flex: 0 0 240px; display: block; }
@@ -48,14 +48,16 @@
     .tool { flex-direction: column; gap: 16px; }
     .tool-image { flex-basis: auto; width: 100%; max-width: 320px; }
   }
-  .tool:last-child { border-bottom: 1px solid var(--line); }
   .tool h2 { font-size: clamp(1.25rem, 1.25rem + ((1vw - 0.2rem) * 1.364), 2rem); font-weight: 400; line-height: 1.2; margin: 0 0 8px; }
   .tool h2 a { color: var(--text); text-decoration: none; }
   .tool h2 a:hover, .tool h2 a:focus-visible { text-decoration: underline; }
   .tool p { margin: 0 0 12px; }
   .links { display: flex; gap: 24px; flex-wrap: wrap; }
 
-  .site-footer.wrap { color: var(--muted); font-size: clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.227), 1rem); padding-top: 24px; padding-bottom: 48px; }
+  .page-nav.wrap { margin-top: 24px; text-align: right; color: var(--muted); font-size: clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.227), 1rem); }
+  .page-nav a { color: var(--muted); }
+  .page-nav .sep { margin: 0 6px; color: var(--line); }
+  .site-footer.wrap { color: var(--muted); font-size: clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.227), 1rem); margin-top: 32px; padding-top: 20px; padding-bottom: 48px; background: linear-gradient(var(--line), var(--line)) center top / calc(100% - 2 * clamp(1.5rem, 5vw, 2rem)) 1px no-repeat; }
   .site-footer a { color: var(--muted); }
 </style>
 </head>
@@ -84,11 +86,16 @@
   </article>
 </main>
 
+<nav class="page-nav wrap" aria-label="More">
+  <a href="https://github.com/thomasgerdes">GitHub</a>
+  <span class="sep" aria-hidden="true">|</span>
+  <a href="https://thomasgerdes.de/">Back to Dr. Thomas Gerdes</a>
+</nav>
+
 <footer class="site-footer wrap">
   © 2026 Thomas Gerdes ·
   <a href="https://thomasgerdes.de/imprint/">Imprint</a> ·
-  <a href="https://thomasgerdes.de/privacy-policy/">Privacy policy</a> ·
-  <a href="https://github.com/thomasgerdes">GitHub</a>
+  <a href="https://thomasgerdes.de/privacy-policy/">Privacy policy</a>
 </footer>
 </body>
 </html>
