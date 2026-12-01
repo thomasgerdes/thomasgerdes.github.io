@@ -25,17 +25,19 @@
   * { box-sizing: border-box; }
   body {
     margin: 0; background: var(--bg); color: var(--text);
-    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-    font-size: 18px; line-height: 1.6;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+    font-size: clamp(1rem, 1rem + ((1vw - 0.2rem) * 0.227), 1.125rem); line-height: 1.6;
   }
   a { color: var(--link); }
-  .wrap { max-width: 872px; margin: 0 auto; padding: 0 16px; }
+  a:hover { text-decoration: none; }
+  a:focus-visible { text-decoration: underline dashed; }
+  .wrap { max-width: calc(720px + 2 * clamp(1.5rem, 5vw, 2rem)); margin: 0 auto; padding: 0 clamp(1.5rem, 5vw, 2rem); }
 
-  .site-header { padding: 24px clamp(16px, 4vw, 48px) 0; text-align: right; font-size: 1rem; }
+  .site-header { padding: 24px clamp(1.5rem, 5vw, 2rem) 0; text-align: right; font-size: clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.227), 1rem); }
   .site-header a { color: var(--muted); }
 
   main.wrap { padding-top: 64px; padding-bottom: 48px; }
-  h1 { font-size: clamp(2.5rem, 7vw, 3.5rem); font-weight: 400; line-height: 1.2; margin: 0 0 16px; }
+  h1 { font-size: clamp(1.976rem, 1.976rem + ((1vw - 0.2rem) * 2.771), 3.5rem); font-weight: 400; line-height: 1.2; margin: 0 0 16px; }
   .lead { margin: 0 0 48px; }
 
   .tool { border-top: 1px solid var(--line); padding: 28px 0; display: flex; gap: 28px; align-items: flex-start; }
@@ -47,13 +49,13 @@
     .tool-image { flex-basis: auto; width: 100%; max-width: 320px; }
   }
   .tool:last-child { border-bottom: 1px solid var(--line); }
-  .tool h2 { font-size: clamp(1.75rem, 4.5vw, 2.5rem); font-weight: 400; line-height: 1.2; margin: 0 0 8px; }
+  .tool h2 { font-size: clamp(1.25rem, 1.25rem + ((1vw - 0.2rem) * 1.364), 2rem); font-weight: 400; line-height: 1.2; margin: 0 0 8px; }
   .tool h2 a { color: var(--text); text-decoration: none; }
   .tool h2 a:hover, .tool h2 a:focus-visible { text-decoration: underline; }
   .tool p { margin: 0 0 12px; }
   .links { display: flex; gap: 24px; flex-wrap: wrap; }
 
-  .site-footer.wrap { color: var(--muted); font-size: .95rem; padding-top: 24px; padding-bottom: 48px; }
+  .site-footer.wrap { color: var(--muted); font-size: clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.227), 1rem); padding-top: 24px; padding-bottom: 48px; }
   .site-footer a { color: var(--muted); }
 </style>
 </head>
