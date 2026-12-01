@@ -48,7 +48,14 @@
   h1 { font-size: clamp(2.4rem, 6vw, 4.25rem); font-weight: 400; line-height: 1.2; margin: 0 0 16px; }
   .lead { margin: 0 0 48px; }
 
-  .tool { border-top: 1px solid var(--line); padding: 28px 0; }
+  .tool { border-top: 1px solid var(--line); padding: 28px 0; display: flex; gap: 28px; align-items: flex-start; }
+  .tool-image { flex: 0 0 240px; display: block; }
+  .tool-image img { display: block; width: 100%; height: auto; }
+  .tool-text { flex: 1; min-width: 0; }
+  @media (max-width: 600px) {
+    .tool { flex-direction: column; gap: 16px; }
+    .tool-image { flex-basis: auto; width: 100%; max-width: 320px; }
+  }
   .tool:last-child { border-bottom: 1px solid var(--line); }
   .tool h2 { font-size: 1.75rem; font-weight: 400; line-height: 1.3; margin: 0 0 8px; }
   .tool h2 a { color: var(--text); text-decoration: none; }
@@ -73,6 +80,10 @@
   <p class="lead">Small web tools for libraries. All of them are open source and run entirely in your browser – no data is uploaded.</p>
 
   <article class="tool">
+    <a class="tool-image" href="/library-new-acquisitions/" tabindex="-1" aria-hidden="true">
+      <img src="library-new-acquisitions.jpg" width="560" height="315" alt="">
+    </a>
+    <div class="tool-text">
     <h2><a href="/library-new-acquisitions/">Library New Acquisitions</a></h2>
     <p>Turns the monthly acquisitions export from the library system into an email newsletter, with APA references, call numbers and DOI links.</p>
     <p class="links">
@@ -80,6 +91,7 @@
       <a href="https://github.com/thomasgerdes/library-new-acquisitions">Source code</a>
       <a href="https://thomasgerdes.de/library-new-acquisitions/">Blog post</a>
     </p>
+    </div>
   </article>
 </main>
 
