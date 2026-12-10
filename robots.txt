@@ -1,0 +1,15 @@
+# robots.txt for tools.thomasgerdes.de
+
+# Block aggressive crawlers
+User-agent: PetalBot
+User-agent: MJ12bot
+User-agent: AhrefsBot
+User-agent: SemrushBot
+Disallow: /
+
+# All other bots (including search engines and AI)
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://tools.thomasgerdes.de/sitemap.xml

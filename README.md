@@ -8,6 +8,7 @@ Landing page for [tools.thomasgerdes.de](https://tools.thomasgerdes.de), listing
 
 1. Enable GitHub Pages in the tool's repository (Settings → Pages → Deploy from branch `main`, `/ (root)`).
 2. Add a card for it to `index.html`.
+3. Add its URL to `sitemap.xml`.
 
 ## Credits
 
