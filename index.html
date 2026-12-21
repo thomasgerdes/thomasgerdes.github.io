@@ -54,9 +54,6 @@
   .tool p { margin: 0 0 12px; font-size: clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.227), 1rem); }
   .links { display: flex; gap: 24px; flex-wrap: wrap; }
 
-  .page-nav.wrap { margin-top: 24px; text-align: right; color: var(--muted); font-size: clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.227), 1rem); }
-  .page-nav a { color: var(--muted); }
-  .page-nav .sep { margin: 0 6px; color: var(--line); }
   .site-footer.wrap { color: var(--muted); font-size: clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.227), 1rem); margin-top: 32px; padding-top: 20px; padding-bottom: 48px; background: linear-gradient(var(--line), var(--line)) center top / calc(100% - 2 * clamp(1.5rem, 5vw, 2rem)) 1px no-repeat; }
   .site-footer a { color: var(--muted); }
 </style>
@@ -84,13 +81,21 @@
     </p>
     </div>
   </article>
-</main>
 
-<nav class="page-nav wrap" aria-label="More">
-  <a href="https://github.com/thomasgerdes">GitHub</a>
-  <span class="sep" aria-hidden="true">|</span>
-  <a href="https://thomasgerdes.de/">Back to Dr. Thomas Gerdes</a>
-</nav>
+  <article class="tool">
+    <a class="tool-image" href="/excel-id-comparator/" tabindex="-1" aria-hidden="true">
+      <img src="excel-id-comparator.jpg" width="560" height="315" alt="">
+    </a>
+    <div class="tool-text">
+    <h2><a href="/excel-id-comparator/">Excel ID Comparator</a></h2>
+    <p>Compares two versions of a spreadsheet by a unique ID such as a PPN or ISBN and shows which records were added, removed or changed, with an Excel report of all differences.</p>
+    <p class="links">
+      <a href="/excel-id-comparator/">Open tool</a>
+      <a href="https://github.com/thomasgerdes/excel-id-comparator">Source code</a>
+    </p>
+    </div>
+  </article>
+</main>
 
 <footer class="site-footer wrap">
   © 2026 Thomas Gerdes ·
