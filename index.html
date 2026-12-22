@@ -105,6 +105,8 @@
   .tool p { margin: 0 0 12px; font-size: clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.227), 1rem); }
   .links { display: flex; gap: 24px; flex-wrap: wrap; }
 
+  .page-nav.wrap { margin-top: 24px; text-align: right; color: var(--muted); font-size: clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.227), 1rem); }
+  .page-nav a { color: var(--muted); }
   .site-footer.wrap { color: var(--muted); font-size: clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.227), 1rem); margin-top: 32px; padding-top: 20px; padding-bottom: 48px; background: linear-gradient(var(--line), var(--line)) center top / calc(100% - 2 * clamp(1.5rem, 5vw, 2rem)) 1px no-repeat; }
   .site-footer a { color: var(--muted); }
 </style>
@@ -147,6 +149,10 @@
     </div>
   </article>
 </main>
+
+<nav class="page-nav wrap" aria-label="More">
+  <a href="https://thomasgerdes.de/">Back to Dr. Thomas Gerdes</a>
+</nav>
 
 <footer class="site-footer wrap">
   © 2026 Thomas Gerdes ·
